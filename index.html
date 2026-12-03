@@ -19,8 +19,8 @@
 <link rel="modulepreload" href="./_npm/pmtiles@4.5.0/66c6e4ba.js">
 <link rel="modulepreload" href="./_npm/@observablehq/plot@0.6.19/2e9f152c.js">
 <link rel="modulepreload" href="./_import/layer-control.62ab765d.js">
-<link rel="modulepreload" href="./_import/map-layers.ce4b15c7.js">
-<link rel="modulepreload" href="./_import/diff-map.b63fc70c.js">
+<link rel="modulepreload" href="./_import/map-layers.b27989c0.js">
+<link rel="modulepreload" href="./_import/diff-map.3908a4e2.js">
 <link rel="modulepreload" href="./_npm/d3@7.9.2/172963d6.js">
 <link rel="modulepreload" href="./_npm/htl@1.0.0/11521f02.js">
 <link rel="modulepreload" href="./_observablehq/stdlib/inputs.6ebee93f.js">
@@ -78,8 +78,9 @@
 import {define} from "./_observablehq/client.ec0bf7de.js";
 import {registerFile} from "./_observablehq/stdlib.cbc6fef6.js";
 
+registerFile("./data/anncsu_coarse_manifest.json", {"name":"./data/anncsu_coarse_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_coarse_manifest.bbcb3043.json","lastModified":1796328588580,"size":517});
 registerFile("./data/anncsu_diff_points_manifest.json", {"name":"./data/anncsu_diff_points_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_diff_points_manifest.d289a57e.json","lastModified":1796319909861,"size":84742});
-registerFile("./data/anncsu_points_manifest.json", {"name":"./data/anncsu_points_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_points_manifest.62dfee22.json","lastModified":1796260858799,"size":2278});
+registerFile("./data/anncsu_points_manifest.json", {"name":"./data/anncsu_points_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_points_manifest.a5e8a19c.json","lastModified":1796326567075,"size":1995});
 registerFile("./data/anncsu_spatial_stats.json", {"name":"./data/anncsu_spatial_stats.json","mimeType":"application/json","path":"./_file/data/anncsu_spatial_stats.854daf1a.json","lastModified":1796260964424,"size":9166371});
 registerFile("./data/anncsu_stats.json", {"name":"./data/anncsu_stats.json","mimeType":"application/json","path":"./_file/data/anncsu_stats.ff9e781b.json","lastModified":1796260923208,"size":1853});
 registerFile("./data/comuni_boundaries.geojson", {"name":"./data/comuni_boundaries.geojson","mimeType":"application/geo+json","path":"./_file/data/comuni_boundaries.abc4216c.geojson","lastModified":1796260968928,"size":5411229});
@@ -92,12 +93,12 @@ html.fragment`<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/
 }});
 
 define({id: "9f70b0de", outputs: ["maplibregl","pmtiles","Plot","LayerControl","createLayerManager","DIFF_KINDS","createDiffMapController"], body: async () => {
-const [{default: maplibregl}, pmtiles, Plot, {LayerControl}, {createLayerManager}, {DIFF_KINDS, createDiffMapController}] = await Promise.all([import("./_npm/maplibre-gl@5.24.1/fb6ec38b.js"), import("./_npm/pmtiles@4.5.0/66c6e4ba.js"), import("./_npm/@observablehq/plot@0.6.19/2e9f152c.js"), import("./_import/layer-control.62ab765d.js"), import("./_import/map-layers.ce4b15c7.js"), import("./_import/diff-map.b63fc70c.js")]);
+const [{default: maplibregl}, pmtiles, Plot, {LayerControl}, {createLayerManager}, {DIFF_KINDS, createDiffMapController}] = await Promise.all([import("./_npm/maplibre-gl@5.24.1/fb6ec38b.js"), import("./_npm/pmtiles@4.5.0/66c6e4ba.js"), import("./_npm/@observablehq/plot@0.6.19/2e9f152c.js"), import("./_import/layer-control.62ab765d.js"), import("./_import/map-layers.b27989c0.js"), import("./_import/diff-map.3908a4e2.js")]);
 
 return {maplibregl,pmtiles,Plot,LayerControl,createLayerManager,DIFF_KINDS,createDiffMapController};
 }});
 
-define({id: "e866a2fd", inputs: ["FileAttachment","displayMode","d3","Inputs","location","createLayerManager"], outputs: ["REGIONS","anncsu_stats","spatial_stats","regioni_boundaries","comuni_boundaries","DATES","MOST_RECENT_DATE","DATE_PALETTE","DATE_COLORS","SmartValue","DIFF_DATES","TABLE_DATES","TABLE_DIFF_DATES","dateShortLabel","latestDateValue","buildDateHeaders","makeSmartMetric","buildTotalTableRows","buildChangeTableRows","scrollableTable","calculatePercentageChange","formatValue","PMTILES_BASE_URL","resolveUrl","pointsManifest","initDateLayersForMap","buildLayerGroupsForMap"], body: async (FileAttachment,displayMode,d3,Inputs,location,createLayerManager) => {
+define({id: "273a0b70", inputs: ["FileAttachment","displayMode","d3","Inputs","location","createLayerManager"], outputs: ["REGIONS","anncsu_stats","spatial_stats","regioni_boundaries","comuni_boundaries","DATES","MOST_RECENT_DATE","DATE_PALETTE","DATE_COLORS","SmartValue","DIFF_DATES","TABLE_DATES","TABLE_DIFF_DATES","dateShortLabel","latestDateValue","buildDateHeaders","makeSmartMetric","buildTotalTableRows","buildChangeTableRows","scrollableTable","calculatePercentageChange","formatValue","PMTILES_BASE_URL","resolveUrl","pointsManifest","coarseManifest","initDateLayersForMap","buildLayerGroupsForMap","applyAttributeFilter"], body: async (FileAttachment,displayMode,d3,Inputs,location,createLayerManager) => {
 // Configurazione:
 // - un file coarse Italia per ogni data
 // - un file punti per ogni coppia (regione, data)
@@ -235,11 +236,12 @@ const PMTILES_BASE_URL = (() => {
 const resolveUrl = (filename) => Promise.resolve(new URL(filename, PMTILES_BASE_URL).href);
 
 const pointsManifest = await FileAttachment("./data/anncsu_points_manifest.json").json().catch(() => null);
+const coarseManifest = await FileAttachment("./data/anncsu_coarse_manifest.json").json().catch(() => null);
 
-const { initDateLayersForMap, buildLayerGroupsForMap } = createLayerManager({
-  DATES, MOST_RECENT_DATE, REGIONS, DATE_COLORS, resolveUrl, pointsManifest
+const { initDateLayersForMap, buildLayerGroupsForMap, applyAttributeFilter } = createLayerManager({
+  DATES, MOST_RECENT_DATE, REGIONS, DATE_COLORS, resolveUrl, pointsManifest, coarseManifest
 });
-return {REGIONS,anncsu_stats,spatial_stats,regioni_boundaries,comuni_boundaries,DATES,MOST_RECENT_DATE,DATE_PALETTE,DATE_COLORS,SmartValue,DIFF_DATES,TABLE_DATES,TABLE_DIFF_DATES,dateShortLabel,latestDateValue,buildDateHeaders,makeSmartMetric,buildTotalTableRows,buildChangeTableRows,scrollableTable,calculatePercentageChange,formatValue,PMTILES_BASE_URL,resolveUrl,pointsManifest,initDateLayersForMap,buildLayerGroupsForMap};
+return {REGIONS,anncsu_stats,spatial_stats,regioni_boundaries,comuni_boundaries,DATES,MOST_RECENT_DATE,DATE_PALETTE,DATE_COLORS,SmartValue,DIFF_DATES,TABLE_DATES,TABLE_DIFF_DATES,dateShortLabel,latestDateValue,buildDateHeaders,makeSmartMetric,buildTotalTableRows,buildChangeTableRows,scrollableTable,calculatePercentageChange,formatValue,PMTILES_BASE_URL,resolveUrl,pointsManifest,coarseManifest,initDateLayersForMap,buildLayerGroupsForMap,applyAttributeFilter};
 }});
 
 define({id: "5710fc97", inputs: ["pmtiles","maplibregl","display"], outputs: ["protocol","mapContainer","map","mapLoaded"], body: (pmtiles,maplibregl,display) => {
@@ -718,7 +720,7 @@ html`<h3>Mappa Regione — ${selected_region}</h3>`
 ))
 }});
 
-define({id: "1a5dbecf", inputs: ["display","maplibregl","regioni_boundaries","spatial_stats","regionSelectInput","Event","filterRegionInput","initDateLayersForMap","LayerControl","buildLayerGroupsForMap"], outputs: ["regionMapEl","regionMap","regionPopup"], body: async (display,maplibregl,regioni_boundaries,spatial_stats,regionSelectInput,Event,filterRegionInput,initDateLayersForMap,LayerControl,buildLayerGroupsForMap) => {
+define({id: "352cdd01", inputs: ["display","maplibregl","regioni_boundaries","spatial_stats","regionSelectInput","Event","filterRegionInput","initDateLayersForMap","applyAttributeFilter","LayerControl","buildLayerGroupsForMap"], outputs: ["regionMapEl","regionMap","regionPopup"], body: async (display,maplibregl,regioni_boundaries,spatial_stats,regionSelectInput,Event,filterRegionInput,initDateLayersForMap,applyAttributeFilter,LayerControl,buildLayerGroupsForMap) => {
 const regionMapEl = display(document.createElement("div"));
 regionMapEl.style.cssText = "width:100%;height:500px;border-radius:8px;overflow:hidden;";
 const regionMap = new maplibregl.Map({
@@ -788,9 +790,7 @@ await initDateLayersForMap(regionMap, "r", {
       .filter(Number.isFinite);
     const boundaryIds = new Set(["region-boundary-fill", "region-boundary-line"]);
     const pointFilter = istatCodes.length ? ["in", ["to-number", ["get", "codice_istat"]], ["literal", istatCodes]] : null;
-    regionMap.getStyle().layers
-      .filter(l => l.id !== "osm" && !boundaryIds.has(l.id))
-      .forEach(l => regionMap.setFilter(l.id, pointFilter));
+    applyAttributeFilter(regionMap, pointFilter, boundaryIds);
   }
 });
 if (regionMap._anncsuLayerControl) regionMap.removeControl(regionMap._anncsuLayerControl);
@@ -799,7 +799,7 @@ regionMap.addControl(regionMap._anncsuLayerControl, "top-right");
 return {regionMapEl,regionMap,regionPopup};
 }});
 
-define({id: "8bf56aba", inputs: ["spatial_stats","selected_region","regionMap"], body: (spatial_stats,selected_region,regionMap) => {
+define({id: "8f4c5703", inputs: ["spatial_stats","selected_region","applyAttributeFilter","regionMap"], body: (spatial_stats,selected_region,applyAttributeFilter,regionMap) => {
 {
   const istatCodes = spatial_stats.comuni.total
     .filter(d => d.regione === selected_region)
@@ -808,9 +808,7 @@ define({id: "8bf56aba", inputs: ["spatial_stats","selected_region","regionMap"],
     .filter(Number.isFinite);
   const boundaryIds = new Set(["region-boundary-fill", "region-boundary-line"]);
   const pointFilter = istatCodes.length ? ["in", ["to-number", ["get", "codice_istat"]], ["literal", istatCodes]] : null;
-  regionMap.getStyle().layers
-    .filter(l => l.id !== "osm" && !boundaryIds.has(l.id))
-    .forEach(l => regionMap.setFilter(l.id, pointFilter));
+  applyAttributeFilter(regionMap, pointFilter, boundaryIds);
   const regionFilter = ["==", ["get", "den_reg"], selected_region];
   regionMap.setFilter("region-boundary-fill", regionFilter);
   regionMap.setFilter("region-boundary-line", regionFilter);
@@ -1154,7 +1152,7 @@ html`<h3>Mappa Comune — ${selected_municipality}</h3>`
 ))
 }});
 
-define({id: "69164e5d", inputs: ["display","maplibregl","comuni_boundaries","spatial_stats","regionSelectInput","Event","filterRegionInput","initDateLayersForMap","LayerControl","buildLayerGroupsForMap"], outputs: ["comuneMapEl","comuneMap","comunePopup"], body: async (display,maplibregl,comuni_boundaries,spatial_stats,regionSelectInput,Event,filterRegionInput,initDateLayersForMap,LayerControl,buildLayerGroupsForMap) => {
+define({id: "ba12ccab", inputs: ["display","maplibregl","comuni_boundaries","spatial_stats","regionSelectInput","Event","filterRegionInput","initDateLayersForMap","applyAttributeFilter","LayerControl","buildLayerGroupsForMap"], outputs: ["comuneMapEl","comuneMap","comunePopup"], body: async (display,maplibregl,comuni_boundaries,spatial_stats,regionSelectInput,Event,filterRegionInput,initDateLayersForMap,applyAttributeFilter,LayerControl,buildLayerGroupsForMap) => {
 const comuneMapEl = display(document.createElement("div"));
 comuneMapEl.style.cssText = "width:100%;height:500px;border-radius:8px;overflow:hidden;";
 const comuneMap = new maplibregl.Map({
@@ -1220,9 +1218,7 @@ await initDateLayersForMap(comuneMap, "c", {
     const normalizedIstat = Number(istat);
     const boundaryIds = new Set(["comune-boundary-fill", "comune-boundary-line"]);
     const pointFilter = Number.isFinite(normalizedIstat) ? ["==", ["to-number", ["get", "codice_istat"]], normalizedIstat] : null;
-    comuneMap.getStyle().layers
-      .filter(l => l.id !== "osm" && !boundaryIds.has(l.id))
-      .forEach(l => comuneMap.setFilter(l.id, pointFilter));
+    applyAttributeFilter(comuneMap, pointFilter, boundaryIds);
   }
 });
 if (comuneMap._anncsuLayerControl) comuneMap.removeControl(comuneMap._anncsuLayerControl);
@@ -1231,7 +1227,7 @@ comuneMap.addControl(comuneMap._anncsuLayerControl, "top-right");
 return {comuneMapEl,comuneMap,comunePopup};
 }});
 
-define({id: "66659e35", inputs: ["municipalitySelectInput","spatial_stats","selected_municipality","comuneMap"], body: (municipalitySelectInput,spatial_stats,selected_municipality,comuneMap) => {
+define({id: "7fe2400a", inputs: ["municipalitySelectInput","spatial_stats","selected_municipality","applyAttributeFilter","comuneMap"], body: (municipalitySelectInput,spatial_stats,selected_municipality,applyAttributeFilter,comuneMap) => {
 {
   void municipalitySelectInput; // dipendenza diretta: riesegui anche quando filter_region cambia e municipalitySelectInput viene ricreato
   const comuneData = spatial_stats.comuni.total.find(d => d.comune === selected_municipality);
@@ -1239,9 +1235,7 @@ define({id: "66659e35", inputs: ["municipalitySelectInput","spatial_stats","sele
   const boundaryIds = new Set(["comune-boundary-fill", "comune-boundary-line"]);
   const normalizedIstat = Number(istat);
   const pointFilter = Number.isFinite(normalizedIstat) ? ["==", ["to-number", ["get", "codice_istat"]], normalizedIstat] : null;
-  comuneMap.getStyle().layers
-    .filter(l => l.id !== "osm" && !boundaryIds.has(l.id))
-    .forEach(l => comuneMap.setFilter(l.id, pointFilter));
+  applyAttributeFilter(comuneMap, pointFilter, boundaryIds);
   comuneMap.setFilter("comune-boundary-fill", istat ? ["==", ["get", "codice_istat"], istat] : ["literal", false]);
   comuneMap.setFilter("comune-boundary-line", istat ? ["==", ["get", "codice_istat"], istat] : ["literal", false]);
   const bbox = comuneData?.bbox;
@@ -1319,7 +1313,7 @@ scrollableTable(
 <p>Analisi dell'evoluzione della georeferenziazione dei numeri civici di ANNCSU basata sui dati scaricabili da <a href="https://www.anncsu.gov.it/it/consultazione-dellarchivio/open-data/Accedi-ai-servizi-di-dowload-massivo-in-Open-data/" target="_blank" rel="noopener noreferrer">https://www.anncsu.gov.it/it/consultazione-dellarchivio/open-data/Accedi-ai-servizi-di-dowload-massivo-in-Open-data/</a></p>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:86e93d55:--></div>
 <div class="observablehq observablehq--block"><!--:9f70b0de:--></div>
-<div class="observablehq observablehq--block"><!--:e866a2fd:--></div>
+<div class="observablehq observablehq--block"><!--:273a0b70:--></div>
 <div class="observablehq observablehq--block"><!--:5710fc97:--></div>
 <div class="observablehq observablehq--block"><!--:b313f89c:--></div>
 <hr>
@@ -1351,8 +1345,8 @@ scrollableTable(
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:d744519e:--></div>
 </div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:4096d0ab:--></div>
-<div class="observablehq observablehq--block"><!--:1a5dbecf:--></div>
-<div class="observablehq observablehq--block"><!--:8bf56aba:--></div>
+<div class="observablehq observablehq--block"><!--:352cdd01:--></div>
+<div class="observablehq observablehq--block"><!--:8f4c5703:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:c09393bf:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:dfa88d87:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:5e516223:--></div>
@@ -1375,15 +1369,15 @@ scrollableTable(
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:60742173:--></div>
 </div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:6d849e55:--></div>
-<div class="observablehq observablehq--block"><!--:69164e5d:--></div>
-<div class="observablehq observablehq--block"><!--:66659e35:--></div>
+<div class="observablehq observablehq--block"><!--:ba12ccab:--></div>
+<div class="observablehq observablehq--block"><!--:7fe2400a:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:41aa4795:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:26860734:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:42ff04db:--></div>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:88acb6d4:--></div>
 </main>
 <footer id="observablehq-footer">
-<div>Built with <a href="https://observablehq.com/" target="_blank" rel="noopener noreferrer">Observable</a> on <a title="2026-12-03T19:16:00">Dec 3, 2026</a>.</div>
+<div>Built with <a href="https://observablehq.com/" target="_blank" rel="noopener noreferrer">Observable</a> on <a title="2026-12-03T21:24:18">Dec 3, 2026</a>.</div>
 </footer>
 </div>
 </body>

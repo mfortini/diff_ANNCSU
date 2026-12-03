@@ -54,13 +54,15 @@ export function createLayerManager({
   REGIONS,
   DATE_COLORS,
   resolveUrl,
-  pointsManifest = null
+  pointsManifest = null,
+  coarseManifest = null
 }) {
   const _visibleDatesByPrefix = new Map();
   const _mapsByPrefix = new Map();
   const _loadedDatesByPrefix = new Map();
   const _regionSourcesByPrefix = new Map();
   const _filterRefreshByPrefix = new Map();
+  const _baseFilters = new Map();
 
   function getVisibleDates(prefix) {
     let visible = _visibleDatesByPrefix.get(prefix);
@@ -133,6 +135,31 @@ export function createLayerManager({
     return sources;
   }
 
+  function bitmaskDateFilter(date, manifest) {
+    let bitIndex = manifest?.date_bits?.[date];
+    if (!Number.isInteger(bitIndex)) bitIndex = manifest?.dates?.indexOf(date);
+    if (manifest?.encoding === "date-bitmask-v1" && Number.isInteger(bitIndex) && bitIndex >= 0) {
+      return ["==", ["%", ["floor", ["/", ["to-number", ["get", "m"]], 2 ** bitIndex]], 2], 1];
+    }
+    return null;
+  }
+
+  function pointDateFilter(date) {
+    return bitmaskDateFilter(date, pointsManifest) ?? ["==", ["get", "date"], date];
+  }
+
+  function combinedFilter(baseFilter, attributeFilter) {
+    if (baseFilter && attributeFilter) return ["all", baseFilter, attributeFilter];
+    return attributeFilter ?? baseFilter ?? null;
+  }
+
+  function applyAttributeFilter(targetMap, attributeFilter, excludeIds = new Set()) {
+    for (const layer of targetMap.getStyle()?.layers ?? []) {
+      if (layer.id === "osm" || excludeIds.has(layer.id) || !_baseFilters.has(layer.id)) continue;
+      targetMap.setFilter(layer.id, combinedFilter(_baseFilters.get(layer.id), attributeFilter));
+    }
+  }
+
   function addPointLayer(targetMap, { layerId, sourceId, date, visibleDates, useDateFilter }) {
     if (targetMap.getLayer(layerId)) return;
     const layerDef = {
@@ -146,8 +173,9 @@ export function createLayerManager({
       layout: { visibility: visibleDates.has(date) ? "visible" : "none" }
     };
     if (useDateFilter) {
-      layerDef.filter = ["==", ["get", "date"], date];
+      layerDef.filter = pointDateFilter(date);
     }
+    _baseFilters.set(layerId, layerDef.filter ?? null);
     targetMap.addLayer(layerDef);
   }
 
@@ -200,18 +228,23 @@ export function createLayerManager({
     const ds = dateSlug(date);
     const regionSources = getRegionSourcesMap(prefix);
 
-    const coarseSourceId = `${prefix}_d${ds}_coarse_src`;
+    const useCoarseBitmask = coarseManifest?.encoding === "date-bitmask-v1" && Boolean(coarseManifest?.file);
+    const coarseSourceId = useCoarseBitmask ? `${prefix}_coarse_bitmask_src` : `${prefix}_d${ds}_coarse_src`;
     if (!targetMap.getSource(coarseSourceId)) {
-      const coarseFileUrl = await resolveUrl(`anncsu_it_${date}.pmtiles.gz`);
+      const coarseFile = useCoarseBitmask ? coarseManifest.file : `anncsu_it_${date}.pmtiles.gz`;
+      const coarseFileUrl = await resolveUrl(coarseFile);
       if (!coarseFileUrl) { loaded.add(date); return; }
       targetMap.addSource(coarseSourceId, { type: "vector", url: `pmtiles://${coarseFileUrl}` });
     }
+    const coarseDateFilter = useCoarseBitmask
+      ? (bitmaskDateFilter(date, coarseManifest) ?? ["literal", false])
+      : null;
 
     for (const tier of BLOB_TIERS) {
       const fillId = `${prefix}_d${ds}_${tier.src}_fill`;
       const lineId = `${prefix}_d${ds}_${tier.src}_line`;
       if (!targetMap.getLayer(fillId)) {
-        targetMap.addLayer({
+        const layerDef = {
           id: fillId,
           type: "fill",
           source: coarseSourceId,
@@ -220,10 +253,13 @@ export function createLayerManager({
           minzoom: tier.zmin,
           maxzoom: tier.zmax,
           layout: { visibility: visibleDates.has(date) ? "visible" : "none" }
-        });
+        };
+        if (coarseDateFilter) layerDef.filter = coarseDateFilter;
+        _baseFilters.set(fillId, layerDef.filter ?? null);
+        targetMap.addLayer(layerDef);
       }
       if (!targetMap.getLayer(lineId)) {
-        targetMap.addLayer({
+        const layerDef = {
           id: lineId,
           type: "line",
           source: coarseSourceId,
@@ -232,7 +268,10 @@ export function createLayerManager({
           minzoom: tier.zmin,
           maxzoom: tier.zmax,
           layout: { visibility: visibleDates.has(date) ? "visible" : "none" }
-        });
+        };
+        if (coarseDateFilter) layerDef.filter = coarseDateFilter;
+        _baseFilters.set(lineId, layerDef.filter ?? null);
+        targetMap.addLayer(layerDef);
       }
     }
 
@@ -320,5 +359,5 @@ export function createLayerManager({
     }];
   }
 
-  return { initDateLayersForMap, buildLayerGroupsForMap, registerFilterRefresh };
+  return { initDateLayersForMap, buildLayerGroupsForMap, registerFilterRefresh, applyAttributeFilter };
 }
