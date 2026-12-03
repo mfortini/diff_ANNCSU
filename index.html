@@ -20,6 +20,7 @@
 <link rel="modulepreload" href="./_npm/@observablehq/plot@0.6.19/2e9f152c.js">
 <link rel="modulepreload" href="./_import/layer-control.62ab765d.js">
 <link rel="modulepreload" href="./_import/map-layers.ce4b15c7.js">
+<link rel="modulepreload" href="./_import/diff-map.b63fc70c.js">
 <link rel="modulepreload" href="./_npm/d3@7.9.2/172963d6.js">
 <link rel="modulepreload" href="./_npm/htl@1.0.0/11521f02.js">
 <link rel="modulepreload" href="./_observablehq/stdlib/inputs.6ebee93f.js">
@@ -77,6 +78,7 @@
 import {define} from "./_observablehq/client.ec0bf7de.js";
 import {registerFile} from "./_observablehq/stdlib.cbc6fef6.js";
 
+registerFile("./data/anncsu_diff_points_manifest.json", {"name":"./data/anncsu_diff_points_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_diff_points_manifest.d289a57e.json","lastModified":1796319909861,"size":84742});
 registerFile("./data/anncsu_points_manifest.json", {"name":"./data/anncsu_points_manifest.json","mimeType":"application/json","path":"./_file/data/anncsu_points_manifest.62dfee22.json","lastModified":1796260858799,"size":2278});
 registerFile("./data/anncsu_spatial_stats.json", {"name":"./data/anncsu_spatial_stats.json","mimeType":"application/json","path":"./_file/data/anncsu_spatial_stats.854daf1a.json","lastModified":1796260964424,"size":9166371});
 registerFile("./data/anncsu_stats.json", {"name":"./data/anncsu_stats.json","mimeType":"application/json","path":"./_file/data/anncsu_stats.ff9e781b.json","lastModified":1796260923208,"size":1853});
@@ -89,10 +91,10 @@ html.fragment`<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/
 ))
 }});
 
-define({id: "dd9575f7", outputs: ["maplibregl","pmtiles","Plot","LayerControl","createLayerManager"], body: async () => {
-const [{default: maplibregl}, pmtiles, Plot, {LayerControl}, {createLayerManager}] = await Promise.all([import("./_npm/maplibre-gl@5.24.1/fb6ec38b.js"), import("./_npm/pmtiles@4.5.0/66c6e4ba.js"), import("./_npm/@observablehq/plot@0.6.19/2e9f152c.js"), import("./_import/layer-control.62ab765d.js"), import("./_import/map-layers.ce4b15c7.js")]);
+define({id: "9f70b0de", outputs: ["maplibregl","pmtiles","Plot","LayerControl","createLayerManager","DIFF_KINDS","createDiffMapController"], body: async () => {
+const [{default: maplibregl}, pmtiles, Plot, {LayerControl}, {createLayerManager}, {DIFF_KINDS, createDiffMapController}] = await Promise.all([import("./_npm/maplibre-gl@5.24.1/fb6ec38b.js"), import("./_npm/pmtiles@4.5.0/66c6e4ba.js"), import("./_npm/@observablehq/plot@0.6.19/2e9f152c.js"), import("./_import/layer-control.62ab765d.js"), import("./_import/map-layers.ce4b15c7.js"), import("./_import/diff-map.b63fc70c.js")]);
 
-return {maplibregl,pmtiles,Plot,LayerControl,createLayerManager};
+return {maplibregl,pmtiles,Plot,LayerControl,createLayerManager,DIFF_KINDS,createDiffMapController};
 }});
 
 define({id: "e866a2fd", inputs: ["FileAttachment","displayMode","d3","Inputs","location","createLayerManager"], outputs: ["REGIONS","anncsu_stats","spatial_stats","regioni_boundaries","comuni_boundaries","DATES","MOST_RECENT_DATE","DATE_PALETTE","DATE_COLORS","SmartValue","DIFF_DATES","TABLE_DATES","TABLE_DIFF_DATES","dateShortLabel","latestDateValue","buildDateHeaders","makeSmartMetric","buildTotalTableRows","buildChangeTableRows","scrollableTable","calculatePercentageChange","formatValue","PMTILES_BASE_URL","resolveUrl","pointsManifest","initDateLayersForMap","buildLayerGroupsForMap"], body: async (FileAttachment,displayMode,d3,Inputs,location,createLayerManager) => {
@@ -292,6 +294,102 @@ define({id: "b313f89c", inputs: ["mapLoaded","initDateLayersForMap","map","Layer
   if (map._anncsuLayerControl) map.removeControl(map._anncsuLayerControl);
   map._anncsuLayerControl = new LayerControl(buildLayerGroupsForMap("main"));
   map.addControl(map._anncsuLayerControl, 'top-right');
+}
+}});
+
+define({id: "79c3c277", inputs: ["FileAttachment","view","Inputs"], outputs: ["diffManifest","diffDates","selected_diff_date"], body: async (FileAttachment,view,Inputs) => {
+const diffManifest = await FileAttachment("./data/anncsu_diff_points_manifest.json").json();
+const diffDates = diffManifest?.dates ?? [];
+const selected_diff_date = view(Inputs.select(
+  diffDates,
+  {label: "Data target", value: diffDates.at(-1)}
+));
+return {diffManifest,diffDates,selected_diff_date};
+}});
+
+define({id: "f62f054b", inputs: ["view","Inputs","DIFF_KINDS"], outputs: ["selected_diff_kinds"], body: (view,Inputs,DIFF_KINDS) => {
+const selected_diff_kinds = view(Inputs.checkbox(
+  DIFF_KINDS.map((d) => d.id),
+  {
+    label: "Tipologie visibili",
+    value: DIFF_KINDS.map((d) => d.id),
+    format: (id) => DIFF_KINDS.find((d) => d.id === id)?.label ?? id
+  }
+));
+return {selected_diff_kinds};
+}});
+
+define({id: "3e090da6", inputs: ["html","DIFF_KINDS","display"], body: async (html,DIFF_KINDS,display) => {
+display(await(
+html`<div class="legend" style="margin:0.5rem 0;display:flex;gap:1rem;flex-wrap:wrap;font-size:0.9rem">
+  ${DIFF_KINDS.map((d) => html`<span><span style="display:inline-block;width:0.7rem;height:0.7rem;border-radius:50%;background:${d.color};margin-right:0.25rem"></span>${d.label}</span>`)}
+</div>`
+))
+}});
+
+define({id: "9d0ce121", inputs: ["html","diffManifest","selected_diff_date","display"], body: async (html,diffManifest,selected_diff_date,display) => {
+display(await(
+html`<p><small>Nuovi: <b>${(diffManifest?.counts?.[selected_diff_date]?.new ?? 0).toLocaleString("it-IT")}</b> · Variati: <b>${(diffManifest?.counts?.[selected_diff_date]?.changed ?? 0).toLocaleString("it-IT")}</b> · Eliminati: <b>${(diffManifest?.counts?.[selected_diff_date]?.missing ?? 0).toLocaleString("it-IT")}</b> (diff ${selected_diff_date} vs snapshot precedente)</small></p>`
+))
+}});
+
+define({id: "ad2bdd43", inputs: ["protocol","display","maplibregl","spatial_stats","createDiffMapController","diffManifest","resolveUrl"], outputs: ["diffMapEl","diffMap","comuniByIstat","diffController"], body: async (protocol,display,maplibregl,spatial_stats,createDiffMapController,diffManifest,resolveUrl) => {
+void protocol;
+const diffMapEl = display(document.createElement("div"));
+diffMapEl.style.cssText = "width:100%;height:650px;border-radius:8px;overflow:hidden;";
+const diffMap = new maplibregl.Map({
+  container: diffMapEl,
+  zoom: 5,
+  center: [12.5, 42.5],
+  hash: false,
+  style: {
+    version: 8,
+    sources: {
+      osm: {
+        type: "raster",
+        tiles: ["https://a.tile.openstreetmap.org/{z}/{x}/{y}.png"],
+        tileSize: 256,
+        attribution: "© OpenStreetMap contributors",
+        maxzoom: 19
+      }
+    },
+    layers: [{
+      id: "osm-gray",
+      type: "raster",
+      source: "osm",
+      paint: {
+        "raster-saturation": -1,
+        "raster-contrast": -0.2,
+        "raster-brightness-min": 0.35,
+        "raster-brightness-max": 1,
+        "raster-opacity": 0.72
+      }
+    }]
+  },
+  minZoom: 5,
+  maxZoom: 18
+});
+diffMap.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showZoom: true, showCompass: true }));
+await new Promise((resolve) => diffMap.once("load", resolve));
+
+const comuniByIstat = new Map(
+  spatial_stats.comuni.total.map((d) => [String(d.codice_istat).padStart(6, "0"), d])
+);
+const diffController = createDiffMapController({
+  map: diffMap,
+  manifest: diffManifest,
+  resolveUrl,
+  popupClass: maplibregl.Popup,
+  comuniByIstat
+});
+diffController.attachPopup();
+return {diffMapEl,diffMap,comuniByIstat,diffController};
+}});
+
+define({id: "31636124", inputs: ["selected_diff_kinds","diffController","selected_diff_date"], body: async (selected_diff_kinds,diffController,selected_diff_date) => {
+{
+  void selected_diff_kinds;
+  await diffController.setDate(selected_diff_date, selected_diff_kinds);
 }
 }});
 
@@ -1209,6 +1307,7 @@ scrollableTable(
 <nav>
 <div>Contents</div>
 <ol>
+<li class="observablehq-secondary-link"><a href="#mappa-diff-tra-snapshot-consecutive">Mappa diff tra snapshot consecutive</a></li>
 <li class="observablehq-secondary-link"><a href="#andamento-civici-georeferenziati">Andamento civici georeferenziati</a></li>
 <li class="observablehq-secondary-link"><a href="#statistiche-regionali">Statistiche Regionali</a></li>
 <li class="observablehq-secondary-link"><a href="#statistiche-comunali">Statistiche Comunali</a></li>
@@ -1219,10 +1318,19 @@ scrollableTable(
 <h1 id="andamento-anncsu" tabindex="-1"><a class="observablehq-header-anchor" href="#andamento-anncsu">Andamento ANNCSU</a></h1>
 <p>Analisi dell'evoluzione della georeferenziazione dei numeri civici di ANNCSU basata sui dati scaricabili da <a href="https://www.anncsu.gov.it/it/consultazione-dellarchivio/open-data/Accedi-ai-servizi-di-dowload-massivo-in-Open-data/" target="_blank" rel="noopener noreferrer">https://www.anncsu.gov.it/it/consultazione-dellarchivio/open-data/Accedi-ai-servizi-di-dowload-massivo-in-Open-data/</a></p>
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:86e93d55:--></div>
-<div class="observablehq observablehq--block"><!--:dd9575f7:--></div>
+<div class="observablehq observablehq--block"><!--:9f70b0de:--></div>
 <div class="observablehq observablehq--block"><!--:e866a2fd:--></div>
 <div class="observablehq observablehq--block"><!--:5710fc97:--></div>
 <div class="observablehq observablehq--block"><!--:b313f89c:--></div>
+<hr>
+<h2 id="mappa-diff-tra-snapshot-consecutive" tabindex="-1"><a class="observablehq-header-anchor" href="#mappa-diff-tra-snapshot-consecutive">Mappa diff tra snapshot consecutive</a></h2>
+<p>Questa mappa mostra, per la data selezionata, il confronto con la snapshot immediatamente precedente. Ai zoom bassi le variazioni sono aggregate in aree multiscala; da z14 sono visibili i punti puntuali. I <strong>variati</strong> includono qualunque modifica di attributo, non solo spostamenti geometrici. Sono considerati solo i civici con coordinate valide: l'acquisto o la perdita della georeferenziazione compare rispettivamente come nuovo/eliminato.</p>
+<div class="observablehq observablehq--block"><!--:79c3c277:--></div>
+<div class="observablehq observablehq--block"><!--:f62f054b:--></div>
+<div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:3e090da6:--></div>
+<div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:9d0ce121:--></div>
+<div class="observablehq observablehq--block"><!--:ad2bdd43:--></div>
+<div class="observablehq observablehq--block"><!--:31636124:--></div>
 <h2 id="andamento-civici-georeferenziati" tabindex="-1"><a class="observablehq-header-anchor" href="#andamento-civici-georeferenziati">Andamento civici georeferenziati</a></h2>
 <div class="observablehq observablehq--block"><!--:d3c01a2f:--></div>
 <div class="card">
@@ -1275,7 +1383,7 @@ scrollableTable(
 <div class="observablehq observablehq--block"><observablehq-loading></observablehq-loading><!--:88acb6d4:--></div>
 </main>
 <footer id="observablehq-footer">
-<div>Built with <a href="https://observablehq.com/" target="_blank" rel="noopener noreferrer">Observable</a> on <a title="2026-12-03T02:21:47">Dec 3, 2026</a>.</div>
+<div>Built with <a href="https://observablehq.com/" target="_blank" rel="noopener noreferrer">Observable</a> on <a title="2026-12-03T19:16:00">Dec 3, 2026</a>.</div>
 </footer>
 </div>
 </body>

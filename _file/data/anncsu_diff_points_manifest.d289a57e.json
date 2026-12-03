@@ -1,0 +1,4280 @@
+{
+  "counts": {
+    "2025-10-10": {
+      "changed": 6970,
+      "missing": 668,
+      "new": 72315
+    },
+    "2025-11-04": {
+      "changed": 5057,
+      "missing": 72121,
+      "new": 279509
+    },
+    "2025-12-02": {
+      "changed": 134525,
+      "missing": 449,
+      "new": 1282669
+    },
+    "2026-01-14": {
+      "changed": 422158,
+      "missing": 4860,
+      "new": 3727741
+    },
+    "2026-02-06": {
+      "changed": 138157,
+      "missing": 6591,
+      "new": 2114707
+    },
+    "2026-03-06": {
+      "changed": 156034,
+      "missing": 54868,
+      "new": 5668718
+    },
+    "2026-04-06": {
+      "changed": 300489,
+      "missing": 38340,
+      "new": 4303707
+    },
+    "2026-05-04": {
+      "changed": 162234,
+      "missing": 3531,
+      "new": 1603949
+    },
+    "2026-06-02": {
+      "changed": 182300,
+      "missing": 21383,
+      "new": 288533
+    },
+    "2026-07-03": {
+      "changed": 119057,
+      "missing": 15429,
+      "new": 115478
+    },
+    "2026-08-03": {
+      "changed": 220461,
+      "missing": 6378,
+      "new": 36370
+    },
+    "2026-09-15": {
+      "changed": 178300,
+      "missing": 3328,
+      "new": 18606
+    },
+    "2026-11-02": {
+      "changed": 328273,
+      "missing": 18966,
+      "new": 16860
+    },
+    "2026-12-01": {
+      "changed": 192294,
+      "missing": 5665,
+      "new": 19637
+    }
+  },
+  "dates": [
+    "2025-10-10",
+    "2025-11-04",
+    "2025-12-02",
+    "2026-01-14",
+    "2026-02-06",
+    "2026-03-06",
+    "2026-04-06",
+    "2026-05-04",
+    "2026-06-02",
+    "2026-07-03",
+    "2026-08-03",
+    "2026-09-15",
+    "2026-11-02",
+    "2026-12-01"
+  ],
+  "files_by_date": {
+    "2025-10-10": [
+      {
+        "file": "anncsu_diff_2025-10-10_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r02.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r10.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r17.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-10-10_r20.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2025-11-04": [
+      {
+        "file": "anncsu_diff_2025-11-04_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r04.pmtiles.gz",
+        "kinds": [
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-11-04_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2025-12-02": [
+      {
+        "file": "anncsu_diff_2025-12-02_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r02.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r10.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r14.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r17.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2025-12-02_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-01-14": [
+      {
+        "file": "anncsu_diff_2026-01-14_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-01-14_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-02-06": [
+      {
+        "file": "anncsu_diff_2026-02-06_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r02.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-02-06_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-03-06": [
+      {
+        "file": "anncsu_diff_2026-03-06_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r02.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-03-06_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-04-06": [
+      {
+        "file": "anncsu_diff_2026-04-06_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-04-06_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-05-04": [
+      {
+        "file": "anncsu_diff_2026-05-04_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-05-04_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-06-02": [
+      {
+        "file": "anncsu_diff_2026-06-02_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-06-02_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-07-03": [
+      {
+        "file": "anncsu_diff_2026-07-03_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r02.pmtiles.gz",
+        "kinds": [
+          "new"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-07-03_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-08-03": [
+      {
+        "file": "anncsu_diff_2026-08-03_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-08-03_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-09-15": [
+      {
+        "file": "anncsu_diff_2026-09-15_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-09-15_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-11-02": [
+      {
+        "file": "anncsu_diff_2026-11-02_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r02.pmtiles.gz",
+        "kinds": [
+          "changed",
+          "missing"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-11-02_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ],
+    "2026-12-01": [
+      {
+        "file": "anncsu_diff_2026-12-01_r01.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "01",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r02.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed"
+        ],
+        "region": "02",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r03.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "03",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r04.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "04",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r05.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "05",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r06.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "06",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r07.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "07",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r08.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "08",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r09.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "09",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r10.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "10",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r11.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "11",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r12.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "12",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r13.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "13",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r14.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "14",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r15.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "15",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r16.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "16",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r17.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "17",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r18.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "18",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r19.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "19",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      },
+      {
+        "file": "anncsu_diff_2026-12-01_r20.pmtiles.gz",
+        "kinds": [
+          "new",
+          "changed",
+          "missing"
+        ],
+        "region": "20",
+        "tiers": [
+          "diff_t2",
+          "diff_t3",
+          "diff_t4",
+          "diff_t5"
+        ]
+      }
+    ]
+  },
+  "kinds": [
+    "new",
+    "changed",
+    "missing"
+  ],
+  "semantics": {
+    "changed": "same key and any attribute changed, not only coordinates",
+    "comparison": "each target date vs immediately previous ANNCSU snapshot",
+    "key": "COD_PRO+COD_COM+PROGRESSIVO_ACCESSO+PROGRESSIVO_SNC",
+    "scope": "only versions with valid non-null coordinates"
+  },
+  "version": 2
+}
